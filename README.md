@@ -18,7 +18,7 @@ Dual-channel DDS waveform, hardware LEDC Square/PWM (up to 20 MHz), frequency sw
 ## Features
 
 * **Unified HotWire Shell (`hotwire-core`):**
-  * Top toolbar with instant **Logic / Scope / SDR / Serial / Gen** tool switcher, automatic `0x83` target software & version verification (`v1.1.1+`), swipeable mobile **BottomSheet** Web Flasher, and Web Serial (Desktop) / WebUSB (Android) auto-reconnect.
+  * Top toolbar with instant **Logic / Scope / Bench / SDR / Serial / Gen** tool switcher, automatic `0x83` target software & version verification (`v1.1.1+`), swipeable mobile **BottomSheet** Web Flasher, and Web Serial (Desktop) / WebUSB (Android) auto-reconnect.
   * One-click `esptool-js` browser flashing for XIAO ESP32-S3 and ESP32-C6 plus an offline Demo simulator.
 * **Dual-Channel Outputs (`D0` & `D1`):**
   * **Hardware LEDC Square & Variable-Duty PWM:** 1 Hz to 20 MHz square wave and 0.5%-99.5% variable-duty PWM with automatic timer resolution selection and zero CPU jitter. Duty resolution is resolution-limited at the top of the range (e.g. 1-bit/50% only at 20 MHz, 2-bit at 10 MHz), matching the ESP32 LEDC clock divider.
