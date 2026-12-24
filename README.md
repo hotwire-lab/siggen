@@ -11,7 +11,7 @@ Dual-channel DDS waveform, hardware LEDC Square/PWM (up to 20 MHz), frequency sw
 * **Live App:** https://hotwire-lab.github.io/siggen/
 * **Repository:** https://github.com/hotwire-lab/siggen
 * **Suite Home:** https://hotwire-lab.github.io/
-* **Stack:** Rust + WebAssembly (Leptos 0.7 CSR + Trunk + `hotwire-core v0.6.0`)
+* **Stack:** Rust + WebAssembly (Leptos 0.7 CSR + Trunk + `hotwire-core v0.7.1`)
 
 > **Try it in 1 click (no hardware required):** Open **[https://hotwire-lab.github.io/siggen/](https://hotwire-lab.github.io/siggen/)** and click **Demo** to explore both waveform channels, sweep, and the pattern generator offline.
 
